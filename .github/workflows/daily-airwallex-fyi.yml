@@ -3,9 +3,9 @@ name: Daily Airwallex FYI
 on:
   workflow_dispatch:
   schedule:
-    # 12:17pm AEST / 1:17pm AEDT. Avoid the busy top of the hour.
     # Always execute delayed jobs; the database prevents duplicate daily digests.
-    - cron: "17 2 * * *"
+    - cron: "0 10 * * *"
+      timezone: Australia/Sydney
 
 permissions:
   contents: read
